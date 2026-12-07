@@ -4,8 +4,8 @@
 # Release tags are `v<version>` (see script/package-mac.sh).
 
 cask "openorchestra" do
-  version "1.11.0"
-  sha256 "b8088c599a6aa9b62d31aedc5ed6b1c6ba5eae926f94a3ccb9617fcca87cb120"
+  version "1.11.1"
+  sha256 "e2195cab2514186fda49c631d829f1abe63127513785a23d1785b17d340940b6"
 
   url "https://github.com/omarpr/openorchestra/releases/download/v#{version}/openOrchestra-#{version}-universal.dmg"
   name "openOrchestra"
